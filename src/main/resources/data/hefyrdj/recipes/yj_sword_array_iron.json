@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [ " A ", " B ", " A " ],
+  "key": {
+    "A": { "item": "yujiancraft:spirit_crystal" },
+    "B": { "item": "minecraft:iron_sword" }
+  },
+  "result": { "item": "hefyrdj:yj_sword_array_iron", "count": 1 },
+  "show_notification": true
+}
